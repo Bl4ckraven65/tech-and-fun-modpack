@@ -29,3 +29,4 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - update modpack overview, mod list, and endgame vision
 - add NeoForge 21.1.268 version
 - complete packwiz installation and mod management guide
+- fix packwiz cli installation link
