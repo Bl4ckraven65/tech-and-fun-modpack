@@ -1,12 +1,12 @@
 # Tech and Fun
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen)
-![Modloader](https://img.shields.io/badge/Modloader-NeoForge-orange)
+![Modloader](https://img.shields.io/badge/Modloader-NeoForge%2021.1.268-orange)
 ![Mods](https://img.shields.io/badge/Mods-101-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Development-blue)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-**Tech and Fun** is a curated tech and questing modpack for **Minecraft 1.21.1 (NeoForge)** designed to deliver ~200 hours of rewarding progression—bridging the gap between bloated kitchen-sink packs and overly tedious expert packs.
+**Tech and Fun** is a curated tech and questing modpack for **Minecraft 1.21.1 (NeoForge 21.1.268)** designed to deliver ~200 hours of rewarding progression—bridging the gap between bloated kitchen-sink packs and overly tedious expert packs.
 
 ## Core Design Philosophy
 
@@ -30,7 +30,7 @@ For the full list of installed mods, check out [`modlist.md`](./modlist.md).
 
 This repository tracks `config/`, `kubejs/`, and pack metadata (`.jar` files are excluded via `.gitignore`).
 
-1. Install **Prism Launcher** and create a **Minecraft 1.21.1** instance with **NeoForge**.
+1. Install **Prism Launcher** and create a **Minecraft 1.21.1** instance with **NeoForge `21.1.268`**.
 2. Clone this repository directly into the instance's `minecraft/` directory:
 
        git clone https://github.com/Bl4ckraven65/tech-and-fun-modpack.git .
