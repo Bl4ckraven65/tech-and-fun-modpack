@@ -21,3 +21,5 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - add README, MIT license, changelog, and issue template
 - update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]
+- update CHANGELOG.md [skip ci]
+- update modpack overview, mod list, and endgame vision
