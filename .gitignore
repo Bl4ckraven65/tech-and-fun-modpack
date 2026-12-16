@@ -1,0 +1,19 @@
+# Spielstaende, Logs & Cache ignorieren
+saves/
+logs/
+crash-reports/
+local/
+backups/
+screenshots/
+downloads/
+.cache/
+
+# Grosse Mod-Dateien & Launcher-Caches ignorieren
+mods/*.jar
+mods/.index/
+
+# Nutzer-spezifische Client-Einstellungen ignorieren
+options.txt
+servers.dat
+usercache.json
+usernamecache.json
