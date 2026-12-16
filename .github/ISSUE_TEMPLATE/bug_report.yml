@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report a crash, broken recipe, or mod conflict
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Pack Version / Commit
+      placeholder: e.g., main / v0.1.0-alpha
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly (e.g., missing recipe, duplicate ingot, crash).
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open JEI and search for...
+        2. Place block...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Log Output (latest.log / crash-report)
+      render: shell
