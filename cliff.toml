@@ -24,12 +24,12 @@ trim = true
 conventional_commits = true
 filter_unconventional = false
 commit_parsers = [
+  { message = "^update CHANGELOG\\.md", skip = true },
+  { message = "^docs\\(changelog\\)", skip = true },
   { message = "^feat", group = "Added" },
   { message = "^balance", group = "Balanced" },
   { message = "^fix", group = "Fixed" },
   { message = "^docs", group = "Documentation" },
   { message = "^ci", group = "CI" },
   { message = "^chore", group = "Changed" },
-  { message = "^docs\\(changelog\\)", skip = true },
-  { message = "^update CHANGELOG\\.md", skip = true },
 ]
