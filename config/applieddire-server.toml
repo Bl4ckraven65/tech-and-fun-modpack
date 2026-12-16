@@ -1,0 +1,58 @@
+#Goo Reactor
+[goo_reactor]
+	#The goo's own transform time (in the world) is divided by this; then by 1 + Speed modules
+	# Default: 8
+	# Range: 1 ~ 1000
+	time_divisor = 8
+	#FE per tick per item being processed, times the recipe's goo tier and 1 + Speed modules
+	# Default: 32
+	# Range: 0 ~ 1000000
+	fe_per_tier = 32
+
+#Dire Refinery
+[fluid_refinery]
+	#Ticks per run (1,000 mB per bucket being refined), divided by 1 + Speed modules
+	# Default: 100
+	# Range: 1 ~ 100000
+	time = 100
+	#FE per tick per bucket being refined, times 1 + Speed modules
+	# Default: 40
+	# Range: 0 ~ 1000000
+	fe_per_tick = 40
+
+#Time Chamber
+[time_chamber]
+	#Ticks to charge the Budding Time Crystal one stage, divided by 1 + Speed modules
+	# Default: 1200
+	# Range: 1 ~ 1000000
+	charge_time = 1200
+	#Ticks per growth step at stage 3 (4 steps make a cluster), divided by 1 + Speed modules
+	# Default: 200
+	# Range: 1 ~ 1000000
+	grow_time = 200
+	#FE per tick while charging or growing, times 1 + Speed modules
+	# Default: 64
+	# Range: 0 ~ 1000000
+	fe_per_tick = 64
+	#Chance per growth step that the crystal uses up its charge (back to stage 0); Just Dire Things uses 0.05
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	deplete_chance = 0.05
+
+#Echoing Chamber (only with Just Dyna Things)
+[echoing_chamber]
+	#Ticks per growth step (4 steps make a cluster), divided by 1 + Speed modules
+	# Default: 25
+	# Range: 1 ~ 1000000
+	grow_time = 25
+	#Multiplier of the budding's own Time Fluid and FE cost per step (Just Dyna Things: 100 mB and 100 FE)
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	cost_multiplier = 1.0
+
+#ME network
+[network]
+	#FE a controller on a cable may draw from the network's AE energy per tick (1 AE = 2 FE)
+	# Default: 16384
+	# Range: > 0
+	fe_per_tick = 16384

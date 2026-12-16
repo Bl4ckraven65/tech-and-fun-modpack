@@ -1,0 +1,101 @@
+- AE2 Draconic Fusion Autocrafter
+- AE2:Crafting Tree
+- AE2WTLib
+- AEInfinityBooster
+- Ad Astra
+- Advanced AE
+- Almost Unified Immersive Engineering
+- AlmostUnified
+- Apotheosis
+- Apothic Attributes
+- Apothic Enchanting
+- Apothic Spawners
+- AppleSkin
+- Applied Dire Things
+- Applied Energistics 2
+- Applied Mekanistics
+- Architectury
+- Athena
+- Balm
+- Better Advanced Tooltips
+- Brandon's Core
+- Carry On
+- Chipped
+- Cloth Config v15 API
+- CodeChicken Lib
+- Common Storage Lib: Core
+- Compact Machines
+- Construction Sticks
+- Cooking for Blockheads
+- CosmeticArmorReworked
+- Domum Ornamentum
+- Draconic Evolution
+- Easy Villagers
+- EnderStorage
+- ExtendedAE
+- FTB Chunks
+- FTB Library
+- FTB Quests
+- FTB Teams
+- FTB Ultimine
+- FTB XMod Compat
+- Farmer's Delight
+- FastLeafDecay
+- Ferrite Core
+- Flux Networks
+- FramedBlocks
+- Fusion
+- GeckoLib 4
+- Glodium
+- GuideME
+- Handcrafted
+- ImmediatelyFast
+- Immersive Engineering
+- Industrial Foregoing
+- Jade
+- Just Dire Things
+- Just Enough Breeding
+- Just Enough Items
+- Just Enough Resources
+- KubeJS
+- KubeJS Oritech
+- Lithium
+- Lithostitched
+- ME Requester
+- MEGA Cells
+- Macaw's Roofs
+- Mekanism
+- Mekanism: Generators
+- MezzConfig
+- ModernFix
+- Modular Routers
+- Moonlight Lib
+- Mouse Tweaks
+- Night Lights
+- Oritech
+- Patchouli
+- Pipez
+- Placebo
+- Polymorph
+- Powah
+- Railcraft Reborn
+- Rechiseled
+- Rechiseled: Applied Energistics 2
+- Rechiseled: Chipped
+- Resourceful Lib
+- Resourcefulconfig
+- Rhino
+- Ribbits
+- Simply Light
+- Sodium
+- Sophisticated Backpacks
+- Sophisticated Core
+- Sophisticated Storage
+- Super Factory Manager \(SFM\)
+- SuperMartijn642's Config Library
+- SuperMartijn642's Core Lib
+- Supplementaries
+- Terralith
+- Titanium
+- Trash Cans
+- YUNG's API
