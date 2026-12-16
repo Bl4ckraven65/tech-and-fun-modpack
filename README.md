@@ -43,7 +43,7 @@ This repository tracks `config/`, `kubejs/`, and **packwiz** mod metadata (`pack
 
 ### 2. Automatic Mod Sync (packwiz)
 
-1. Download `packwiz-installer-bootstrap.jar` from the [official packwiz-installer-bootstrap releases](https://github.com/packwiz/packwiz-installer-bootstrap/releases) and place it in the **instance root folder** (one level above `minecraft/`, next to `instance.cfg`).
+1. Download `packwiz-installer-bootstrap.jar` from the [packwiz-installer-bootstrap releases](https://github.com/packwiz/packwiz-installer-bootstrap/releases) and place it in the **instance root folder** (one level above `minecraft/`, next to `instance.cfg`).
 2. In Prism Launcher, open **Edit Instance → Settings → Custom Commands**, enable **Custom Commands**, and set the **Pre-launch command** to:
    ```bash
    "$INST_JAVA" -jar "$INST_DIR/packwiz-installer-bootstrap.jar" pack.toml
@@ -52,7 +52,7 @@ This repository tracks `config/`, `kubejs/`, and **packwiz** mod metadata (`pack
 
 ### 3. Managing Mods
 
-When adding or updating mods on any machine (requires the [packwiz CLI](https://github.com/packwiz/packwiz/releases)), run inside `minecraft/`:
+When adding or updating mods on any machine (see [packwiz installation](https://packwiz.infra.link/installation/)), run inside `minecraft/`:
 ```bash
 packwiz curseforge add mod-slug
 packwiz update --all
