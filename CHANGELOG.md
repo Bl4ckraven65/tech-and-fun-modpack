@@ -4,6 +4,10 @@ All notable changes to **Tech and Fun** will be documented in this file.
 ## [Unreleased]
 
 
+### Added
+- expand modpack to 101 mods with Draconic Evolution, IE, Oritech, Ad Astra, FTB Quests, and deco
+
+
 ### CI
 - add automated changelog workflow with git-cliff
 - format CI heading and spacing in cliff.toml
@@ -15,4 +19,5 @@ All notable changes to **Tech and Fun** will be documented in this file.
 
 ### Documentation
 - add README, MIT license, changelog, and issue template
+- update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]
