@@ -30,4 +30,5 @@ commit_parsers = [
   { message = "^docs", group = "Documentation" },
   { message = "^ci", group = "CI" },
   { message = "^chore", group = "Changed" },
+  { message = "^docs\\(changelog\\)", skip = true },
 ]
