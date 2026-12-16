@@ -2,7 +2,7 @@
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen)
 ![Modloader](https://img.shields.io/badge/Modloader-NeoForge%2021.1.268-orange)
-![Mods](https://img.shields.io/badge/Mods-101-blue)
+![Mods](https://img.shields.io/badge/Mods-99-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Development-blue)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
@@ -16,7 +16,7 @@
 - **Meaningful Endgame Goal:** Rather than throwing random unrelated items into a giant crafting grid, all major tech and exploration paths converge into constructing a massive endgame multiblock with real functional rewards.
 - **Cozy & Customizable Bases:** Extensive building, lighting, and cosmetic options let players build lived-in bases alongside high-tech factories.
 
-## Featured Mods (101 Total)
+## Featured Mods (99 Total)
 
 - **Storage & Logistics:** Applied Energistics 2, Advanced AE, ExtendedAE, MEGA Cells, Applied Mekanistics, Super Factory Manager (SFM), Modular Routers, Pipez, EnderStorage, Sophisticated Storage & Backpacks
 - **Tech, Industry & Power:** Mekanism (+ Generators), Draconic Evolution, Oritech, Immersive Engineering, Industrial Foregoing, Powah, Just Dire Things, Flux Networks, Compact Machines
@@ -37,8 +37,27 @@ This repository tracks `config/`, `kubejs/`, and **packwiz** mod metadata (`pack
    ```bash
    git init
    git branch -M main
-   git remote add origin (https://github.com/Bl4ckraven65/tech-and-fun-modpack.git)
+   git remote add origin [https://github.com/Bl4ckraven65/tech-and-fun-modpack.git](https://github.com/Bl4ckraven65/tech-and-fun-modpack.git)
    git pull origin main
+   ```
+
+### 2. Automatic Mod Sync (packwiz)
+
+1. Download `packwiz-installer-bootstrap.jar` from the [official packwiz-installer-bootstrap releases](https://github.com/packwiz/packwiz-installer-bootstrap/releases) and place it in the **instance root folder** (one level above `minecraft/`, next to `instance.cfg`).
+2. In Prism Launcher, open **Edit Instance → Settings → Custom Commands**, enable **Custom Commands**, and set the **Pre-launch command** to:
+   ```bash
+   "$INST_JAVA" -jar "$INST_DIR/packwiz-installer-bootstrap.jar" pack.toml
+   ```
+3. Launch the instance — `packwiz-installer` will automatically download and update all required CurseForge mods before Minecraft starts.
+
+### 3. Managing Mods
+
+When adding or updating mods on any machine (requires the [packwiz CLI](https://github.com/packwiz/packwiz/releases)), run inside `minecraft/`:
+```bash
+packwiz curseforge add mod-slug
+packwiz update --all
+```
+Commit and push the updated `pack.toml`, `index.toml`, and `mods/*.pw.toml` files afterwards.
 
 ## Contributing & Feedback
 
