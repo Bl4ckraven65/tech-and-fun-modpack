@@ -11,6 +11,7 @@ All notable changes to **Tech and Fun** will be documented in this file.
 ### CI
 - add automated changelog workflow with git-cliff
 - format CI heading and spacing in cliff.toml
+- exclude automated changelog commits from output
 
 
 ### Changed
@@ -25,5 +26,6 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]
 - update modpack overview, mod list, and endgame vision
+- update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]
