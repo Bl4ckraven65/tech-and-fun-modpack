@@ -28,14 +28,17 @@ For the full list of installed mods, check out [`modlist.md`](./modlist.md).
 
 ## Local Development Setup
 
-This repository tracks `config/`, `kubejs/`, and pack metadata (`.jar` files are excluded via `.gitignore`).
+This repository tracks `config/`, `kubejs/`, and **packwiz** mod metadata (`pack.toml`, `index.toml`, and `mods/*.pw.toml`). Mod `.jar` files and local caches are excluded via `.gitignore`.
+
+### 1. Instance & Repository Setup
 
 1. Install **Prism Launcher** and create a **Minecraft 1.21.1** instance with **NeoForge `21.1.268`**.
-2. Clone this repository directly into the instance's `minecraft/` directory:
-
-       git clone https://github.com/Bl4ckraven65/tech-and-fun-modpack.git .
-
-3. Install the required mods via Prism Launcher (see [`modlist.md`](./modlist.md)).
+2. Open a terminal inside the instance's `minecraft/` directory and pull this repository:
+   ```bash
+   git init
+   git branch -M main
+   git remote add origin (https://github.com/Bl4ckraven65/tech-and-fun-modpack.git)
+   git pull origin main
 
 ## Contributing & Feedback
 

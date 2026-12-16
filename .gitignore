@@ -19,3 +19,12 @@ options.txt
 servers.dat
 usercache.json
 usernamecache.json
+
+# packwiz-Installer & Mod-Laufzeitdaten
+packwiz.json
+patchouli_data.json
+.mixin.out/
+
+# Lokale Packs & Server-Caches
+server-resource-packs/
+shaderpacks/

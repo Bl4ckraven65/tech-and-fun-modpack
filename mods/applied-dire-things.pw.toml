@@ -1,0 +1,13 @@
+name = "Applied Dire Things"
+filename = "applieddire-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7184b8dd172156d42a06189d7bb4e1c3313e58de"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9283330
+project-id = 1758788
