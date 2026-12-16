@@ -21,6 +21,7 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - initialize modpack base with AE2, Mekanism, Powah, and KubeJS
 - ignore dynamic pack cache directories
 - removed old cache directories
+- stop tracking patchouli_data.json
 
 
 ### Documentation
