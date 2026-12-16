@@ -15,6 +15,7 @@ All notable changes to **Tech and Fun** will be documented in this file.
 
 ### Changed
 - initialize modpack base with AE2, Mekanism, Powah, and KubeJS
+- ignore dynamic pack cache directories
 
 
 ### Documentation
@@ -23,3 +24,4 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]
 - update modpack overview, mod list, and endgame vision
+- update CHANGELOG.md [skip ci]
