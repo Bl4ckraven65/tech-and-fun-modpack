@@ -1,20 +1,22 @@
 [changelog]
 header = """
-# Changelog\n
-All notable changes to **Tech and Fun** will be documented in this file.\n
+# Changelog
+
+All notable changes to **Tech and Fun** will be documented in this file.
 """
 body = """
 {% if version %}\
-    ## [{{ version | trim_start_matches(pat="v") }}] - {{ timestamp | date(format="%Y-%m-%d") }}
+## [{{ version | trim_start_matches(pat="v") }}] - {{ timestamp | date(format="%Y-%m-%d") }}
 {% else %}\
-    ## [Unreleased]
+## [Unreleased]
 {% endif %}\
 {% for group, commits in commits | group_by(attribute="group") %}
-    ### {{ group | striptags | trim | upper_first }}
-    {% for commit in commits %}
-        - {{ commit.message | split(pat="\n") | first | trim }}\
-    {% endfor %}
-{% endfor %}\n
+
+### {{ group | striptags | trim }}
+{% for commit in commits %}\
+- {{ commit.message | split(pat="\n") | first | trim }}
+{% endfor %}\
+{% endfor %}
 """
 trim = true
 
@@ -26,5 +28,6 @@ commit_parsers = [
   { message = "^balance", group = "Balanced" },
   { message = "^fix", group = "Fixed" },
   { message = "^docs", group = "Documentation" },
+  { message = "^ci", group = "CI" },
   { message = "^chore", group = "Changed" },
 ]
