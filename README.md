@@ -1,25 +1,30 @@
 # Tech and Fun
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=flat-square)
-![Loader](https://img.shields.io/badge/Modloader-NeoForge-orange?style=flat-square)
-![Status](https://img.shields.io/badge/Status-In%20Development-blue?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen)
+![Modloader](https://img.shields.io/badge/Modloader-NeoForge-orange)
+![Mods](https://img.shields.io/badge/Mods-101-blue)
+![Status](https://img.shields.io/badge/Status-In%20Development-blue)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-**Tech and Fun** is a curated tech-focused modpack for **Minecraft 1.21.1 (NeoForge)** designed to bridge the gap between bloated kitchen-sink packs and overly tedious expert packs.
+**Tech and Fun** is a curated tech and questing modpack for **Minecraft 1.21.1 (NeoForge)** designed to deliver ~200 hours of rewarding progression—bridging the gap between bloated kitchen-sink packs and overly tedious expert packs.
 
 ## Core Design Philosophy
 
-- **Centered Around AE2:** Applied Energistics 2 is the logistical backbone of the pack—emphasizing channel planning, sub-networks, and clean auto-crafting.
-- **Rewarding Multiblocks, Zero Microcrafting:** Large industrial machines and multiblock structures take center stage without forcing 15-step manual crafting chains for basic components.
+- **Centered Around AE2:** Applied Energistics 2 (with *Advanced AE*, *ExtendedAE*, and *MEGA Cells*) is the logistical backbone of the pack—emphasizing channel planning, sub-networks, and clean on-demand auto-crafting.
+- **Rewarding Multiblocks, Zero Tedious Microcrafting:** Large industrial structures, fusion crafting, and space infrastructure take center stage without forcing 15-step manual crafting chains for basic components.
 - **No Create Dependency:** Built purely around classic and modern tech mods (machines, power grids, gases, and digital logistics) without mandatory kinetic contraptions.
-- **Curated & Performant:** Focused mod selection paired with modern performance optimizations for high FPS and stable server TPS.
+- **Meaningful Endgame Goal:** Rather than throwing random unrelated items into a giant crafting grid, all major tech and exploration paths converge into constructing a massive endgame multiblock with real functional rewards.
+- **Cozy & Customizable Bases:** Extensive building, lighting, and cosmetic options let players build lived-in bases alongside high-tech factories.
 
-## Core Mods (WIP)
+## Featured Mods (101 Total)
 
-- **Storage & Logistics:** Applied Energistics 2, Advanced AE, Applied Mekanistics, GuideME
-- **Tech & Power:** Mekanism, Mekanism: Generators, Powah
-- **Tweaks & Progression:** KubeJS, Just Enough Items (JEI), Jade
-- **Performance:** Sodium, Lithium, ModernFix, FerriteCore, ImmediatelyFast
+- **Storage & Logistics:** Applied Energistics 2, Advanced AE, ExtendedAE, MEGA Cells, Applied Mekanistics, Super Factory Manager (SFM), Modular Routers, Pipez, EnderStorage, Sophisticated Storage & Backpacks
+- **Tech, Industry & Power:** Mekanism (+ Generators), Draconic Evolution, Oritech, Immersive Engineering, Industrial Foregoing, Powah, Just Dire Things, Flux Networks, Compact Machines
+- **Space, World & Progression:** Ad Astra, Apotheosis, Terralith, FTB Quests, Farmer's Delight, Cooking for Blockheads, Easy Villagers
+- **Building, Deco & Cosmetics:** Rechiseled, Chipped, FramedBlocks, Domum Ornamentum, Handcrafted, Supplementaries, Night Lights, Simply Light, Macaw's Roofs, CosmeticArmorReworked
+- **Tweaks, Unification & Performance:** KubeJS, Almost Unified, Polymorph, Just Enough Items (JEI), Jade, Sodium, Lithium, ModernFix, FerriteCore, ImmediatelyFast
+
+For the full list of installed mods, check out [`modlist.md`](./modlist.md).
 
 ## Local Development Setup
 
@@ -27,10 +32,10 @@ This repository tracks `config/`, `kubejs/`, and pack metadata (`.jar` files are
 
 1. Install **Prism Launcher** and create a **Minecraft 1.21.1** instance with **NeoForge**.
 2. Clone this repository directly into the instance's `minecraft/` directory:
-   ```bash
-   git clone https://github.com/Bl4ckraven65/tech-and-fun-modpack.git .
-   ```
-3. Install the required mods via Prism Launcher (see `modlist.md` once exported).
+
+       git clone https://github.com/Bl4ckraven65/tech-and-fun-modpack.git .
+
+3. Install the required mods via Prism Launcher (see [`modlist.md`](./modlist.md)).
 
 ## Contributing & Feedback
 
