@@ -37,7 +37,7 @@ This repository tracks `config/`, `kubejs/`, and **packwiz** mod metadata (`pack
    ```bash
    git init
    git branch -M main
-   git remote add origin [https://github.com/Bl4ckraven65/tech-and-fun-modpack.git](https://github.com/Bl4ckraven65/tech-and-fun-modpack.git)
+   git remote add origin https://github.com/Bl4ckraven65/tech-and-fun-modpack.git
    git pull origin main
    ```
 
