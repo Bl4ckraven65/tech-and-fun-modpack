@@ -13,6 +13,7 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - format CI heading and spacing in cliff.toml
 - exclude automated changelog commits from output
 - skip changelog update commits by message
+- move skip rules above docs parser in cliff.toml
 
 
 ### Changed
@@ -23,11 +24,4 @@ All notable changes to **Tech and Fun** will be documented in this file.
 
 ### Documentation
 - add README, MIT license, changelog, and issue template
-- update CHANGELOG.md [skip ci]
-- update CHANGELOG.md [skip ci]
-- update CHANGELOG.md [skip ci]
 - update modpack overview, mod list, and endgame vision
-- update CHANGELOG.md [skip ci]
-- update CHANGELOG.md [skip ci]
-- update CHANGELOG.md [skip ci]
-- update CHANGELOG.md [skip ci]
