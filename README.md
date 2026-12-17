@@ -2,7 +2,7 @@
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen)
 ![Modloader](https://img.shields.io/badge/Modloader-NeoForge%2021.1.268-orange)
-![Mods](https://img.shields.io/badge/Mods-140-blue)
+![Mods](https://img.shields.io/badge/Mods-146-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Development-blue)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
