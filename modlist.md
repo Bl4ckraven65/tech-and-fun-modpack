@@ -4,7 +4,6 @@
 - AEInfinityBooster
 - Ad Astra
 - Advanced AE
-- Almost Unified Immersive Engineering
 - AlmostUnified
 - Apotheosis
 - Apothic Attributes
@@ -15,23 +14,36 @@
 - Applied Energistics 2
 - Applied Mekanistics
 - Architectury
+- Ars Nouveau
 - Athena
 - Balm
 - Better Advanced Tooltips
 - Brandon's Core
 - Carry On
+- Cataclysm x YUNG's Better Nether Fortresses Compat
 - Chipped
+- ChoiceTheorem's Overhauled Village
 - Cloth Config v15 API
 - CodeChicken Lib
 - Common Storage Lib: Core
 - Compact Machines
 - Construction Sticks
+- Continuity: NeoForged
 - Cooking for Blockheads
 - CosmeticArmorReworked
+- Creeper Overhaul
+- Cristel Lib
+- Critters and Companions
+- Cupboard mod
+- Curios API
 - Domum Ornamentum
 - Draconic Evolution
 - Easy Villagers
-- EnderStorage
+- Ecologics
+- Enderman Overhaul
+- Entity Model Features
+- Entity Texture Features
+- Explorer's Compass
 - ExtendedAE
 - FTB Chunks
 - FTB Library
@@ -40,11 +52,13 @@
 - FTB Ultimine
 - FTB XMod Compat
 - Farmer's Delight
+- Fast Noise Mod
 - FastLeafDecay
 - Ferrite Core
 - Flux Networks
 - FramedBlocks
 - Fusion
+- Fzzy Config
 - GeckoLib 4
 - Glodium
 - GuideME
@@ -57,10 +71,14 @@
 - Just Enough Breeding
 - Just Enough Items
 - Just Enough Resources
+- Kotlin for Forge
 - KubeJS
 - KubeJS Oritech
+- L\_Ender's Cataclysm 1\.21\.1
 - Lithium
 - Lithostitched
+- Lootintegrations mod
+- Lootr
 - ME Requester
 - MEGA Cells
 - Macaw's Roofs
@@ -71,6 +89,7 @@
 - Modular Routers
 - Moonlight Lib
 - Mouse Tweaks
+- Nature's Compass
 - Night Lights
 - Oritech
 - Patchouli
@@ -78,24 +97,150 @@
 - Placebo
 - Polymorph
 - Powah
+- Productive Bees
 - Railcraft Reborn
 - Rechiseled
 - Rechiseled: Applied Energistics 2
 - Rechiseled: Chipped
+- Regions Unexplored
+- Regions Unexplored: Terrain Diffusion
 - Resourceful Lib
 - Resourcefulconfig
 - Rhino
 - Ribbits
+- ScalableLux
 - Simply Light
+- Simply Swords
+- Simply Tooltips
 - Sodium
 - Sophisticated Backpacks
 - Sophisticated Core
 - Sophisticated Storage
+- Spider Overhaul
+- Structure Essentials mod
+- Structure Layout Optimizer
+- Structurify
 - Super Factory Manager \(SFM\)
 - SuperMartijn642's Config Library
 - SuperMartijn642's Core Lib
 - Supplementaries
-- Terralith
+- The Bumblezone
 - Titanium
 - Trash Cans
+- When Dungeons Arise
 - YUNG's API
+- YUNG's Better Desert Temples
+- YUNG's Better End Island
+- YUNG's Better Jungle Temples
+- YUNG's Better Nether Fortresses
+- YUNG's Better Ocean Monuments
+- YUNG's Better Strongholds
+- YUNG's Better Witch Huts
+- YetAnotherConfigLib
+- Zombie Variants
+- ad\-astra\.pw\.toml
+- advancedae\.pw\.toml
+- ae2\-crafting\-tree\.pw\.toml
+- ae2\-draconic\-fusion\-autocrafter\.pw\.toml
+- aeinfinitybooster\.pw\.toml
+- almost\-unified\-ie\.pw\.toml
+- almostunified\.pw\.toml
+- apotheosis\.pw\.toml
+- apothic\-attributes\.pw\.toml
+- apothic\-enchanting\.pw\.toml
+- apothic\-spawners\.pw\.toml
+- appleskin\.pw\.toml
+- applied\-dire\-things\.pw\.toml
+- applied\-energistics\-2\-wireless\-terminals\.pw\.toml
+- applied\-energistics\-2\.pw\.toml
+- applied\-mekanistics\.pw\.toml
+- architectury\-api\.pw\.toml
+- athena\.pw\.toml
+- balm\.pw\.toml
+- better\-advanced\-tooltips\.pw\.toml
+- brandons\-core\.pw\.toml
+- carry\-on\.pw\.toml
+- chipped\.pw\.toml
+- cloth\-config\.pw\.toml
+- codechicken\-lib\-1\-8\.pw\.toml
+- common\-storage\-lib\.pw\.toml
+- compact\-machines\.pw\.toml
+- construction\-sticks\.pw\.toml
+- cooking\-for\-blockheads\.pw\.toml
+- cosmetic\-armor\-reworked\.pw\.toml
+- domum\-ornamentum\.pw\.toml
+- draconic\-evolution\.pw\.toml
+- easy\-villagers\.pw\.toml
+- ender\-storage\-1\-8\.pw\.toml
+- ex\-pattern\-provider\.pw\.toml
+- farmers\-delight\.pw\.toml
+- fast\-leaf\-decay\.pw\.toml
+- fastasyncworldsave mod
+- ferritecore\.pw\.toml
+- flux\-networks\.pw\.toml
+- framedblocks\.pw\.toml
+- ftb\-chunks\-forge\.pw\.toml
+- ftb\-library\-forge\.pw\.toml
+- ftb\-quests\-forge\.pw\.toml
+- ftb\-teams\-forge\.pw\.toml
+- ftb\-ultimine\-forge\.pw\.toml
+- ftb\-xmod\-compat\.pw\.toml
+- fusion\-connected\-textures\.pw\.toml
+- geckolib\.pw\.toml
+- glodium\.pw\.toml
+- guideme\.pw\.toml
+- handcrafted\.pw\.toml
+- immediatelyfast\.pw\.toml
+- immersive\-engineering\.pw\.toml
+- industrial\-foregoing\.pw\.toml
+- jade\.pw\.toml
+- jei\.pw\.toml
+- just\-dire\-things\.pw\.toml
+- just\-enough\-resources\-jer\.pw\.toml
+- justenoughbreeding\.pw\.toml
+- kubejs\-oritech\.pw\.toml
+- kubejs\.pw\.toml
+- lionfishapi
+- lithium\.pw\.toml
+- lithostitched\.pw\.toml
+- lootintegration\_wda mod
+- lootintegrations\_ctov mod
+- lootintegrations\_yungs mod
+- macaws\-roofs\.pw\.toml
+- mega\-cells\.pw\.toml
+- mekanism\-generators\.pw\.toml
+- mekanism\.pw\.toml
+- merequester\.pw\.toml
+- mezzconfig\.pw\.toml
+- modernfix\.pw\.toml
+- modular\-routers\.pw\.toml
+- mouse\-tweaks\.pw\.toml
+- nightlights\.pw\.toml
+- oritech\.pw\.toml
+- patchouli\.pw\.toml
+- pipez\.pw\.toml
+- placebo\.pw\.toml
+- polymorph\.pw\.toml
+- powah\-rearchitected\.pw\.toml
+- railcraft\-reborn\.pw\.toml
+- rechiseled\-applied\-energistics\-2\.pw\.toml
+- rechiseled\-chipped\.pw\.toml
+- rechiseled\.pw\.toml
+- resourceful\-config\.pw\.toml
+- resourceful\-lib\.pw\.toml
+- rhino\.pw\.toml
+- ribbits\.pw\.toml
+- selene\.pw\.toml
+- simply\-light\.pw\.toml
+- sodium\.pw\.toml
+- sophisticated\-backpacks\.pw\.toml
+- sophisticated\-core\.pw\.toml
+- sophisticated\-storage\.pw\.toml
+- super\-factory\-manager\.pw\.toml
+- supermartijn642s\-config\-lib\.pw\.toml
+- supermartijn642s\-core\-lib\.pw\.toml
+- supplementaries\.pw\.toml
+- terrain\-diffusion\-mc
+- titanium\.pw\.toml
+- trash\-cans\.pw\.toml
+- yungs\-api\-neoforge\.pw\.toml
