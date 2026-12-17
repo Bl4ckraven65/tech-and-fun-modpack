@@ -23,6 +23,7 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - removed old cache directories
 - stop tracking patchouli_data.json
 - update mod configs and add packwiz installer
+- ignore packwiz-installer.jar
 
 
 ### Documentation
