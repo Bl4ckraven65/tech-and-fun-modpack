@@ -22,6 +22,7 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - ignore dynamic pack cache directories
 - removed old cache directories
 - stop tracking patchouli_data.json
+- update mod configs and add packwiz installer
 
 
 ### Documentation
@@ -31,3 +32,4 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - complete packwiz installation and mod management guide
 - fix packwiz cli installation link
 - fix git clone url formatting part two
+- update mod count
