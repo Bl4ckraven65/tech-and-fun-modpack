@@ -36,3 +36,4 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - fix packwiz cli installation link
 - fix git clone url formatting part two
 - update mod count
+- update modlist and readme mod count to 146
