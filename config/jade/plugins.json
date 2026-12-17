@@ -111,6 +111,9 @@
   "apothic_enchanting": {
     "ench": true
   },
+  "balm": {
+    "jade": true
+  },
   "ae2": {
     "part_icon": true,
     "charger": true,
@@ -143,5 +146,13 @@
   },
   "supplementaries": {
     "hat_stand": true
+  },
+  "cookingforblockheads": {
+    "fridge": true,
+    "oven": true,
+    "sink": true,
+    "preservation_chamber": true,
+    "milk_jar": true,
+    "toaster": true
   }
 }
