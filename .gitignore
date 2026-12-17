@@ -21,6 +21,7 @@ usercache.json
 usernamecache.json
 
 # packwiz-Installer & Mod-Laufzeitdaten
+packwiz-installer.jar
 packwiz.json
 patchouli_data.json
 .mixin.out/
