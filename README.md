@@ -17,7 +17,7 @@
 - **Meaningful Endgame Goal:** Rather than throwing random unrelated items into a giant crafting grid, all major tech and exploration paths converge into constructing a massive endgame multiblock with real functional rewards.
 - **Cozy & Customizable Bases:** Extensive building, lighting, and cosmetic options let players build lived-in bases alongside high-tech factories.
 
-## Featured Mods (140 Total)
+## Featured Mods (146 Total)
 
 - **Storage & Logistics:** Applied Energistics 2, Advanced AE, ExtendedAE, MEGA Cells, Applied Mekanistics, Applied Dire Things, ME Requester, Super Factory Manager (SFM), Modular Routers, Pipez, Sophisticated Storage & Backpacks, Trash Cans
 - **Tech, Industry & Power:** Mekanism (+ Generators), Draconic Evolution, Oritech, Immersive Engineering, Industrial Foregoing, Powah, Just Dire Things, Flux Networks, Compact Machines, Railcraft Reborn, Productive Bees
