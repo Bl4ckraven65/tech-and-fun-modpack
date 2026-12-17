@@ -25,6 +25,7 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - stop tracking patchouli_data.json
 - update mod configs and add packwiz installer
 - ignore packwiz-installer.jar
+- refresh index and update modlist
 
 
 ### Documentation
