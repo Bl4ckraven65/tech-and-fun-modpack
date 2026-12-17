@@ -2,7 +2,7 @@
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen)
 ![Modloader](https://img.shields.io/badge/Modloader-NeoForge%2021.1.268-orange)
-![Mods](https://img.shields.io/badge/Mods-99-blue)
+![Mods](https://img.shields.io/badge/Mods-101-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Development-blue)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
@@ -16,7 +16,7 @@
 - **Meaningful Endgame Goal:** Rather than throwing random unrelated items into a giant crafting grid, all major tech and exploration paths converge into constructing a massive endgame multiblock with real functional rewards.
 - **Cozy & Customizable Bases:** Extensive building, lighting, and cosmetic options let players build lived-in bases alongside high-tech factories.
 
-## Featured Mods (99 Total)
+## Featured Mods (101 Total)
 
 - **Storage & Logistics:** Applied Energistics 2, Advanced AE, ExtendedAE, MEGA Cells, Applied Mekanistics, Super Factory Manager (SFM), Modular Routers, Pipez, EnderStorage, Sophisticated Storage & Backpacks
 - **Tech, Industry & Power:** Mekanism (+ Generators), Draconic Evolution, Oritech, Immersive Engineering, Industrial Foregoing, Powah, Just Dire Things, Flux Networks, Compact Machines
