@@ -1,0 +1,19 @@
+filename = 'Fancy-Crops-v1.4.zip'
+name = "(Bee's) Fancy Crops"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v1.4'
+
+[download]
+hash = 'a247188ff93c19045cda4344d80e3cb6e1b00494'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9509567
+project-id = 884709

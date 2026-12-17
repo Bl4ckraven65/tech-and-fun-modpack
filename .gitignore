@@ -29,3 +29,17 @@ patchouli_data.json
 # Lokale Packs & Server-Caches
 server-resource-packs/
 shaderpacks/
+
+# Grosse Ressourcenpakete ignorieren (nur packwiz .index/.pw.toml behalten)
+resourcepacks/*.zip
+resourcepacks/*.jar
+
+# Temporaere Config-Backups
+config/structurify/structurify_backup_*.json
+
+# Grosse Terrain-Diffusion-Modelle ignorieren
+terrain-diffusion-models/
+
+# Weitere lokale Ordner/Dateien
+texturepacks/
+command_history.txt

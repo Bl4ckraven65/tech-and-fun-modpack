@@ -1,0 +1,19 @@
+filename = "AL's Allays+FA 1.1.zip"
+name = "AL's Allay Pack x Fresh Animations"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4', '1.20.5', '1.20.6', '1.21' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "AL's Allays+FA 1.1"
+
+[download]
+hash = '35d85d96906fb669d278053913f52da4fe37168c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5519775
+project-id = 990690

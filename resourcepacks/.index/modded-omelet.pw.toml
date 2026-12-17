@@ -1,0 +1,47 @@
+filename = 'Modded-Omelet-120-172.zip'
+name = 'Modded Omelet - Modern Spawn Eggs'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2',
+    '26.3',
+    '26.4'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Modded Omelet 1.7.2 [1.20+]'
+
+[download]
+hash = 'bdd26cba62c0218f633d98e483082977a5e77fd5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10053907
+project-id = 1296468
+
+[[x-prismlauncher-dependencies]]
+addonId = '958094'
+type = 'OPTIONAL'

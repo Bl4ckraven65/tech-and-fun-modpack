@@ -1,0 +1,74 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-12-17_17-46-14",
+  "general": {},
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "dungeons_arise:aviary",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:bandit_towers",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:coliseum",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:foundry",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:heavenly_challenger",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:heavenly_conqueror",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:heavenly_rider",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:illager_corsair",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:illager_galley",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:infested_temple",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:keep_kayra",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:kisegi_sanctuary",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:plague_asylum",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:shiraz_palace",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:thornborn_towers",
+      "is_disabled": true
+    },
+    {
+      "name": "dungeons_arise:undead_pirate_ship",
+      "is_disabled": true
+    }
+  ],
+  "structure_sets": [],
+  "structure_template_pools": []
+}
