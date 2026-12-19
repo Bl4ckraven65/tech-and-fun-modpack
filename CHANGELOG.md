@@ -8,6 +8,7 @@ All notable changes to **Tech and Fun** will be documented in this file.
 - expand modpack to 101 mods with Draconic Evolution, IE, Oritech, Ad Astra, FTB Quests, and deco
 - setup packwiz with CurseForge mods and update docs
 - add biome, structure, and mob overhaul mods and tune configs
+- add new mods, tune worldgen, and configure multiblock previews
 
 
 ### CI
