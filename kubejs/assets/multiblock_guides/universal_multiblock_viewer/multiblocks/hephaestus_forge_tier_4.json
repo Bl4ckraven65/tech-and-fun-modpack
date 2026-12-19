@@ -1,0 +1,47 @@
+{
+    "format": 1,
+    "id": "umv_fa:hephaestus_forge_tier_4",
+    "title": "Hephaestus Forge (Tier 4)",
+    "description": "Upgrade an active Tier 3 Hephaestus Forge in place via the Hephaestus Forge Upgrading ritual.",
+    "default_variant": "tier_4",
+    "variants": [
+        {
+            "id": "tier_4",
+            "title": "Tier 4 Structure",
+            "palette": {
+                "P": { "block": "forbidden_arcanus:polished_darkstone", "label": "Polished Darkstone" },
+                "G": { "block": "forbidden_arcanus:gilded_chiseled_polished_darkstone", "label": "Gilded Chiseled Polished Darkstone" },
+                "C": { "block": "forbidden_arcanus:chiseled_arcane_polished_darkstone", "label": "Chiseled Arcane Polished Darkstone" },
+                "F": { "block": "forbidden_arcanus:hephaestus_forge_tier_4", "label": "Hephaestus Forge (Tier 4)" }
+            },
+            "layers": [
+                [
+                    "   PPP   ",
+                    " PPPGPPP ",
+                    " PGPPPGP ",
+                    "PPPPCPPPP",
+                    "PGPCGCPGP",
+                    "PPPPCPPPP",
+                    " PGPPPGP ",
+                    " PPPGPPP ",
+                    "   PPP   "
+                ],
+                [
+                    "         ",
+                    "         ",
+                    "         ",
+                    "         ",
+                    "    F    ",
+                    "         ",
+                    "         ",
+                    "         ",
+                    "         "
+                ]
+            ]
+        }
+    ],
+    "lookups": {
+        "U": [ "forbidden_arcanus:hephaestus_forge_tier_4" ],
+        "R": [ "forbidden_arcanus:hephaestus_forge_tier_4" ]
+    }
+}

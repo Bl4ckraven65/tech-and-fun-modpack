@@ -1,9 +1,11 @@
 - AE2 Draconic Fusion Autocrafter
 - AE2:Crafting Tree
-- AE2WTLib
 - AEInfinityBooster
+- Actually Additions
 - Ad Astra
+- Ad Astra: Giselle Addon
 - Advanced AE
+- All The Leaks
 - AlmostUnified
 - Apotheosis
 - Apothic Attributes
@@ -12,37 +14,50 @@
 - AppleSkin
 - Applied Dire Things
 - Applied Energistics 2
+- AE2WTLib
+- AppliedFlux
 - Applied Mekanistics
 - Architectury
+- Ars Additions
 - Ars Nouveau
+- Ars Énergistique
 - Athena
 - Balm
+- Baubley Heart Canisters
 - Better Advanced Tooltips
 - Brandon's Core
+- Building Gadgets 2
 - Carry On
 - Cataclysm x YUNG's Better Nether Fortresses Compat
+- Chimes
 - Chipped
+- Chisel Reborn
 - ChoiceTheorem's Overhauled Village
 - Cloth Config v15 API
 - CodeChicken Lib
+- Cognition
+- Colorful Hearts
 - Common Storage Lib: Core
 - Compact Machines
 - Construction Sticks
-- Continuity: NeoForged
 - Cooking for Blockheads
 - CosmeticArmorReworked
 - Creeper Overhaul
 - Cristel Lib
 - Critters and Companions
+- Cryonic Config
 - Cupboard mod
 - Curios API
 - Domum Ornamentum
 - Draconic Evolution
+- EMI
 - Easy Villagers
 - Ecologics
+- ElevatorMod
+- Ender's Delight
+- EnderStorage
 - Enderman Overhaul
 - Entity Model Features
-- Entity Texture Features
 - Explorer's Compass
 - ExtendedAE
 - FTB Chunks
@@ -51,12 +66,18 @@
 - FTB Teams
 - FTB Ultimine
 - FTB XMod Compat
+- Factory Blocks
 - Farmer's Delight
 - Fast Noise Mod
 - FastLeafDecay
 - Ferrite Core
+- Fluid Drawers Legacy
 - Flux Networks
+- Forbidden Arcanus
+- Forbidden Arcanus Automation
+- Forbidden Arcanus JS
 - FramedBlocks
+- Framework
 - Fusion
 - Fzzy Config
 - GeckoLib 4
@@ -66,18 +87,23 @@
 - ImmediatelyFast
 - Immersive Engineering
 - Industrial Foregoing
+- Industrial Foregoing Souls
 - Jade
 - Just Dire Things
 - Just Enough Breeding
 - Just Enough Items
+- Just Enough Mekanism Multiblocks
 - Just Enough Resources
 - Kotlin for Forge
 - KubeJS
 - KubeJS Oritech
 - L\_Ender's Cataclysm 1\.21\.1
+- lionfishapi
 - Lithium
 - Lithostitched
 - Lootintegrations mod
+- lootintegrations\_ctov mod
+- LootJS
 - Lootr
 - ME Requester
 - MEGA Cells
@@ -85,12 +111,18 @@
 - Mekanism
 - Mekanism: Generators
 - MezzConfig
+- MezzConfig GUI
 - ModernFix
 - Modular Routers
 - Moonlight Lib
+- More Axolotl Variants API
+- More Axolotl Variants Mod
 - Mouse Tweaks
+- MrCrayfish's Furniture Mod: Refurbished
+- My Nether's Delight
 - Nature's Compass
 - Night Lights
+- OctoLib
 - Oritech
 - Patchouli
 - Pipez
@@ -98,14 +130,16 @@
 - Polymorph
 - Powah
 - Productive Bees
+- Pylons
 - Railcraft Reborn
 - Rechiseled
 - Rechiseled: Applied Energistics 2
 - Rechiseled: Chipped
 - Regions Unexplored
 - Regions Unexplored: Terrain Diffusion
-- Resourceful Lib
+- Relics
 - Resourcefulconfig
+- Resourceful Lib
 - Rhino
 - Ribbits
 - ScalableLux
@@ -117,6 +151,7 @@
 - Sophisticated Core
 - Sophisticated Storage
 - Spider Overhaul
+- Storage Drawers
 - Structure Essentials mod
 - Structure Layout Optimizer
 - Structurify
@@ -124,9 +159,13 @@
 - SuperMartijn642's Config Library
 - SuperMartijn642's Core Lib
 - Supplementaries
+- terrain\-diffusion\-mc
 - The Bumblezone
 - Titanium
 - Trash Cans
+- Universal Multiblock Viewer \(JEI/EMI\)
+- Uppers
+- Valhelsia Core
 - When Dungeons Arise
 - YUNG's API
 - YUNG's Better Desert Temples
@@ -137,10 +176,6 @@
 - YUNG's Better Strongholds
 - YUNG's Better Witch Huts
 - YetAnotherConfigLib
-- Zombie Variants
-- fastasyncworldsave mod
-- lionfishapi
-- lootintegration\_wda mod
-- lootintegrations\_ctov mod
 - lootintegrations\_yungs mod
-- terrain\-diffusion\-mc
+- Zombie Variants
+- Entity Texture Features

@@ -1,8 +1,4 @@
 {
-  "framedblocks": {
-    "framed_item_frame": true,
-    "framed_block_generic": true
-  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -57,38 +53,22 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "compactmachines": {
-    "show_owner": false,
-    "bound_machine": true
-  },
-  "railcraft": {
-    "signals": true,
-    "track_component": true,
-    "locomotive": true,
-    "switch_track": true
-  },
   "apothic_spawners": {
     "spawner": true
-  },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
   },
   "applieddire": {
     "machine": true,
     "part": true
-  },
-  "oritech": {
-    "machine_core_controller": true
   },
   "ftbquests": {
     "barrier": true
   },
   "immersiveengineering": {
     "multiblock_icon": true
+  },
+  "fluiddrawerslegacy": {
+    "controller": true,
+    "fluiddrawer": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -101,18 +81,9 @@
     "block_properties": false,
     "mod_name": true
   },
-  "apotheosis": {
-    "adventure": true
-  },
   "extendedae": {
     "jade_chamber": true,
     "jade_wireless": true
-  },
-  "apothic_enchanting": {
-    "ench": true
-  },
-  "balm": {
-    "jade": true
   },
   "ae2": {
     "part_icon": true,
@@ -125,18 +96,6 @@
     "power_storage": true,
     "crafting_monitor": true,
     "part_name": true
-  },
-  "productivebees": {
-    "bee": true,
-    "solitary_nest": true,
-    "canvas_beehive": true,
-    "bee_attributes": true
-  },
-  "modularrouters": {
-    "router": true
-  },
-  "ars_nouveau": {
-    "mob_jar": true
   },
   "mekanism": {
     "chemical": true,
@@ -153,9 +112,6 @@
   "pipez": {
     "pipe": true
   },
-  "supplementaries": {
-    "hat_stand": true
-  },
   "cookingforblockheads": {
     "fridge": true,
     "oven": true,
@@ -163,5 +119,59 @@
     "preservation_chamber": true,
     "milk_jar": true,
     "toaster": true
+  },
+  "storagedrawers": {
+    "display.stacklimit": true,
+    "main": true,
+    "display.content": true,
+    "display.status": true
+  },
+  "framedblocks": {
+    "framed_item_frame": true,
+    "framed_block_generic": true
+  },
+  "compactmachines": {
+    "show_owner": false,
+    "bound_machine": true
+  },
+  "railcraft": {
+    "signals": true,
+    "track_component": true,
+    "locomotive": true,
+    "switch_track": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
+  "oritech": {
+    "machine_core_controller": true
+  },
+  "apotheosis": {
+    "adventure": true
+  },
+  "apothic_enchanting": {
+    "ench": true
+  },
+  "balm": {
+    "jade": true
+  },
+  "productivebees": {
+    "bee": true,
+    "solitary_nest": true,
+    "canvas_beehive": true,
+    "bee_attributes": true
+  },
+  "modularrouters": {
+    "router": true
+  },
+  "ars_nouveau": {
+    "mob_jar": true
+  },
+  "supplementaries": {
+    "hat_stand": true
   }
 }

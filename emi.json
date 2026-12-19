@@ -1,0 +1,50 @@
+{
+  "favorites": [],
+  "lookup_history": [
+    "item:cataclysm:mechanical_fusion_anvil",
+    {
+      "type": "fluid",
+      "id": "oritech:still_naphtha",
+      "amount": 0
+    },
+    {
+      "type": "fluid",
+      "id": "oritech:still_diesel",
+      "amount": 0
+    },
+    "item:domum_ornamentum:architectscutter",
+    {
+      "type": "item",
+      "id": "domum_ornamentum:shingle_slab",
+      "amount": 64
+    },
+    "item:minecraft:mangrove_fence",
+    "item:minecraft:birch_pressure_plate",
+    "item:minecraft:dark_oak_fence_gate",
+    "item:minecraft:dark_oak_trapdoor",
+    "item:minecraft:acacia_pressure_plate",
+    "item:forbidden_arcanus:hephaestus_forge_tier_1",
+    "item:apotheosis:reforging_table",
+    "item:mekanismgenerators:fusion_reactor_port",
+    "item:forbidden_arcanus:hephaestus_forge_tier_5",
+    "item:forbidden_arcanus:hephaestus_forge_tier_4",
+    "item:forbidden_arcanus:hephaestus_forge_tier_3",
+    "item:forbidden_arcanus:hephaestus_forge_tier_2",
+    "item:simplyswords:runic_forge",
+    "item:forbidden_arcanus:clibano_core",
+    "item:oritech:fragment_forge_block",
+    "item:oritech:atomic_forge_block",
+    "item:forbidden_arcanus:divine_pact",
+    "item:sfm:network_tool"
+  ],
+  "craft_history": [],
+  "recipe_defaults": {
+    "added": [
+      "simplyswords:runic_forge"
+    ],
+    "tags": {},
+    "resolutions": {},
+    "disabled": []
+  },
+  "hidden_stacks": []
+}

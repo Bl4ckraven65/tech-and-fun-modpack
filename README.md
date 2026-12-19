@@ -2,7 +2,7 @@
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen)
 ![Modloader](https://img.shields.io/badge/Modloader-NeoForge%2021.1.268-orange)
-![Mods](https://img.shields.io/badge/Mods-146-blue)
+![Mods](https://img.shields.io/badge/Mods-181-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Development-blue)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
@@ -10,22 +10,22 @@
 
 ## Core Design Philosophy
 
-- **Centered Around AE2:** Applied Energistics 2 (with *Advanced AE*, *ExtendedAE*, and *MEGA Cells*) is the logistical backbone of the pack—emphasizing channel planning, sub-networks, and clean on-demand auto-crafting.
+- **Centered Around AE2:** Applied Energistics 2 (with *Advanced AE*, *ExtendedAE*, *MEGA Cells*, and *AppliedFlux*) is the logistical backbone of the pack—emphasizing channel planning, sub-networks, and clean on-demand auto-crafting.
 - **Rewarding Multiblocks, Zero Tedious Microcrafting:** Large industrial structures, fusion crafting, and space infrastructure take center stage without forcing 15-step manual crafting chains for basic components.
 - **No Create Dependency:** Built purely around classic and modern tech mods (machines, power grids, gases, and digital logistics) without mandatory kinetic contraptions.
 - **Curated Worldgen & Lively Exploration:** A performance-friendly overworld powered by *Regions Unexplored*, *Ecologics*, *CTOV*, *YUNG's Better Structures*, and hand-tuned *When Dungeons Arise* structures (with massive lag-heavy mega-dungeons disabled via *Structurify*).
 - **Meaningful Endgame Goal:** Rather than throwing random unrelated items into a giant crafting grid, all major tech and exploration paths converge into constructing a massive endgame multiblock with real functional rewards.
-- **Cozy & Customizable Bases:** Extensive building, lighting, and cosmetic options let players build lived-in bases alongside high-tech factories.
+- **Cozy & Customizable Bases:** Extensive building, lighting, furniture, and cosmetic options let players build lived-in bases alongside high-tech factories.
 
-## Featured Mods (146 Total)
+## Featured Mods (181 Total)
 
-- **Storage & Logistics:** Applied Energistics 2, Advanced AE, ExtendedAE, MEGA Cells, Applied Mekanistics, Applied Dire Things, ME Requester, Super Factory Manager (SFM), Modular Routers, Pipez, Sophisticated Storage & Backpacks, Trash Cans
-- **Tech, Industry & Power:** Mekanism (+ Generators), Draconic Evolution, Oritech, Immersive Engineering, Industrial Foregoing, Powah, Just Dire Things, Flux Networks, Compact Machines, Railcraft Reborn, Productive Bees
-- **Magic & Progression:** Ars Nouveau, Apotheosis, The Bumblezone, FTB Quests, Simply Swords, Farmer's Delight, Cooking for Blockheads, Easy Villagers
-- **Worldgen, Biomes & Structures:** Ad Astra, Regions Unexplored (+ Terrain Diffusion), Ecologics, ChoiceTheorem's Overhauled Village (CTOV), When Dungeons Arise, L_Ender's Cataclysm, YUNG's Better Structures, Ribbits, Lootr
-- **Mobs, Wildlife & Visuals:** Critters and Companions, Creeper Overhaul, Enderman Overhaul, Spider Overhaul, Zombie Variants, Entity Texture Features (ETF), Entity Model Features (EMF), Continuity
-- **Building, Deco & Cosmetics:** Rechiseled, Chipped, FramedBlocks, Domum Ornamentum, Handcrafted, Supplementaries, Night Lights, Simply Light, Macaw's Roofs, CosmeticArmorReworked
-- **Tweaks, Structure Control & Performance:** KubeJS (+ Oritech), Almost Unified, Structurify, Structure Layout Optimizer, Polymorph, Just Enough Items (JEI), Jade, Sodium, Lithium, ModernFix, FerriteCore, ImmediatelyFast, ScalableLux
+- **Storage & Logistics:** Applied Energistics 2, Advanced AE, ExtendedAE, MEGA Cells, AppliedFlux, Ars Énergistique, Super Factory Manager (SFM), Modular Routers, Pipez, Sophisticated Storage & Backpacks, Storage Drawers
+- **Tech, Industry & Power:** Mekanism, Draconic Evolution, Oritech, Immersive Engineering, Industrial Foregoing, Actually Additions, Powah, Just Dire Things, Flux Networks, Compact Machines, Railcraft Reborn, Productive Bees, Ad Astra
+- **Magic & Progression:** Ars Nouveau, Forbidden Arcanus, Apotheosis, Relics, The Bumblezone, FTB Quests, Simply Swords, Farmer's Delight, Easy Villagers
+- **Worldgen, Biomes & Structures:** Regions Unexplored, Ecologics, ChoiceTheorem's Overhauled Village (CTOV), When Dungeons Arise, L_Ender's Cataclysm, YUNG's Better Structures, Ribbits, Lootr
+- **Mobs, Wildlife & Visuals:** Critters and Companions, Creeper Overhaul, Enderman Overhaul, Spider Overhaul, Zombie Variants, Entity Texture Features (ETF), Entity Model Features (EMF)
+- **Building, Deco & Cosmetics:** Rechiseled, Chipped, Chisel Reborn, FramedBlocks, Domum Ornamentum, Handcrafted, MrCrayfish's Furniture Mod: Refurbished, Supplementaries, Building Gadgets 2, Night Lights, Simply Light, Macaw's Roofs, CosmeticArmorReworked
+- **Tweaks, Structure Control & Performance:** KubeJS, LootJS, Almost Unified, Structurify, Structure Layout Optimizer, Polymorph, JEI, EMI, Universal Multiblock Viewer, Jade, Sodium, Lithium, ModernFix, FerriteCore, ImmediatelyFast, ScalableLux
 
 For the full list of installed mods, check out [`modlist.md`](./modlist.md).
 
